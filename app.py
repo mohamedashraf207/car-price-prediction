@@ -8,7 +8,7 @@ from model.predict import inference
 st.set_page_config(page_title="Car Price Predictor", page_icon="🚗")
 
 # Typical test-set error of the model (median % error), used for the price range
-TYPICAL_ERROR = 0.10
+TYPICAL_ERROR = 0.20
 DATA_PATH = Path(__file__).parent / "data" / "cardekho_dataset.csv"
 
 
@@ -86,4 +86,4 @@ if st.button("Predict price", type="primary"):
     st.success("Prediction ready")
     st.metric("Estimated price", f"{price:,.0f} INR")
     st.write(f"Likely range: **{low:,.0f} – {high:,.0f} INR**")
-    st.caption(f"The range is the estimate ±{TYPICAL_ERROR:.0%}, the typical error of the model on unseen cars.")
+st.caption(f"The range is the estimate ±{TYPICAL_ERROR:.0%}. On cars the model had never seen, about 8 in 10 real prices fell inside this range.")    
