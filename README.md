@@ -3,7 +3,7 @@
 A machine learning project that estimates the market price of a used car from its brand, model, age, mileage, fuel type, transmission and engine specifications. It includes the full experiment notebook and an interactive Streamlit app.
 
 ## Demo
-🔗 **Live app:** <[paste your Streamlit Cloud link here](https://car-price-predictor-788.streamlit.app/)>
+🔗 **Live app:** <[car-price-predictor-788.streamlit.app](https://car-price-predictor-788.streamlit.app/)>
 
 ## Features
 - Predicts the price in INR from 11 car attributes
